@@ -7,6 +7,19 @@ PhotoForYou est une application web développée dans le cadre du BTS SIO SLAM. 
 Le projet est développé progressivement en PHP orienté objet, avec une base de données MySQL et le framework Bootstrap.
 
 ---
+## 📌 État d'avancement du projet
+
+**Version actuelle : Parties 1 et 2 réalisées.**
+
+Le projet est développé progressivement en plusieurs étapes :
+
+- ✅ **Partie 1 :** Interface Bootstrap, navigation dynamique et gestion des rôles.
+- ✅ **Partie 2 :** Modélisation SCD/MLD, base de données, inscription, authentification et gestion des utilisateurs en POO.
+- ⏳ **Partie 3 :** En cours de préparation – traitements MySQL, procédures stockées, triggers, API REST et traçabilité.
+
+La Partie 3 n'est pas encore implémentée dans cette version du dépôt. Elle sera intégrée ultérieurement à l'application existante.
+
+---
 
 ## 🎯 Objectifs du projet
 
